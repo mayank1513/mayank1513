@@ -1,12 +1,12 @@
 {
   "npm": {
-    "total": 27149918,
-    "formatted": "27.1M",
+    "total": 27495524,
+    "formatted": "27.5M",
     "failed": 0,
-    "monthly": 3049041,
+    "monthly": 3048434,
     "monthly_formatted": "3.0M",
-    "weekly": 791877,
-    "weekly_formatted": "791.9k"
+    "weekly": 791626,
+    "weekly_formatted": "791.6k"
   },
   "stackoverflow": {
     "reputation": 19482,
@@ -19,8 +19,8 @@
     }
   },
   "github": {
-    "total": 607,
-    "mayank1513": 240,
+    "total": 605,
+    "mayank1513": 238,
     "react18-tools": 266,
     "md2docx": 101
   }
