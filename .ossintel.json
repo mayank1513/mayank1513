@@ -1,0 +1,8 @@
+{
+  "$schema": "https://ossintel.js.org/schemas/0.3.0/schema.json",
+  "version": "1",
+  "identities": {
+    "npm": "mayank1513",
+    "stackoverflow": "9640177"
+  }
+}

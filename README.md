@@ -1,4 +1,4 @@
-[<img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" alt="Hola" width="50" height="50" style="padding:150px"/>](https://mayankchaudhari.com) &nbsp;&nbsp;&nbsp;&nbsp; [<img src="/devops.png" width="90" height="90" />](https://learn.microsoft.com/en-us/users/mayankchaudhari-7595/credentials/3fecfbc2d9f3c0e4) &nbsp;&nbsp;&nbsp;&nbsp; [<img src="/ai.png" width="80" height="80"/>](https://learn.microsoft.com/api/credentials/share/en-us/MayankChaudhari-7595/B260BA735B9266C4?sharingId=C8E84CAF421EA445) &nbsp;&nbsp;&nbsp;&nbsp; [![Mayank Chaudhari StackOverflow](.badges/stack-overflow.svg)](https://stackoverflow.com/users/9640177/mayank1513)
+[<img src="https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif" alt="Hola" width="50" height="50" />](https://mayankchaudhari.com) &nbsp;&nbsp;&nbsp;&nbsp; [<img src="/devops.png" width="90" height="90" />](https://learn.microsoft.com/en-us/users/mayankchaudhari-7595/credentials/3fecfbc2d9f3c0e4) &nbsp;&nbsp;&nbsp;&nbsp; [<img src="/ai.png" width="80" height="80"/>](https://learn.microsoft.com/api/credentials/share/en-us/MayankChaudhari-7595/B260BA735B9266C4?sharingId=C8E84CAF421EA445) &nbsp;&nbsp;&nbsp;&nbsp; [![Mayank Chaudhari StackOverflow](.badges/stack-overflow.svg)](https://stackoverflow.com/users/9640177/mayank1513) &nbsp;&nbsp;&nbsp;&nbsp; [![OSSIQ](https://raw.githubusercontent.com/ossintel/badges/main/user/mayank1513.svg)](https://ossintel.js.org/user/mayank1513)
 
 [![Typing SVG](https://raw.githubusercontent.com/mayank1513/mayank1513/refs/heads/main/hola.svg)](https://mayankchaudhari.com)
 
@@ -28,7 +28,7 @@
 
 # [Courses](https://mayankchaudhari.com/courses)
 
-- [The Game of Chess with Next.js, React and TypeScrypt](https://www.udemy.com/course/game-of-chess-with-nextjs-react-and-typescrypt/?referralCode=851A28F10B254A8523FE)
+- [The Game of Chess with Next.js, React and TypeScript](https://www.udemy.com/course/game-of-chess-with-nextjs-react-and-typescrypt/?referralCode=851A28F10B254A8523FE)
 - [React + Next JS with TypeScript](https://www.udemy.com/course/react-and-next-js-with-typescript/?referralCode=7202184A1E57C3DCA8B2)
 - [Vue 3 Essentials](https://www.udemy.com/course/vue-3-essentials/?referralCode=E6D2FDE2B8B06C1991F1)
 - [Vue.JS Crash Course + Guide](https://www.udemy.com/course/vuejs-complete-course-plus-guide/?referralCode=93BDA4A1FE3F73C37CD2)
@@ -42,17 +42,3 @@
 - [The Role and Importance of Unit Testing, Integration Testing, and End-to-End &lpar;E2E&rpar; Testing in React.](https://mayank1513.medium.com/the-role-and-importance-of-unit-testing-integration-testing-and-end-to-end-e2e-testing-in-react-b2f9174ccffa?source=rss-c239fa1052f9------2)
 - [Understanding dvh: The CSS Dynamic Viewport Height](https://mayank1513.medium.com/understanding-dvh-the-css-dynamic-viewport-height-9ddf70a77c6c?source=rss-c239fa1052f9------2)
 <!-- BLOG-POST-LIST:END -->
-
-<!--
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
