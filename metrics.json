@@ -1,7 +1,7 @@
 {
   "npm": {
-    "total": 30207115,
-    "formatted": "30.2M",
+    "total": 29553117,
+    "formatted": "29.5M",
     "failed": 0,
     "monthly": 4280815,
     "monthly_formatted": "4.3M",
@@ -19,9 +19,9 @@
     }
   },
   "github": {
-    "total": 610,
+    "total": 611,
     "mayank1513": 241,
     "react18-tools": 267,
-    "md2docx": 102
+    "md2docx": 103
   }
 }
