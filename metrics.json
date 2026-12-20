@@ -1,11 +1,11 @@
 {
   "npm": {
-    "total": 30080154,
-    "formatted": "30.1M",
+    "total": 30232865,
+    "formatted": "30.2M",
     "failed": 0,
-    "monthly": 4239408,
+    "monthly": 4239388,
     "monthly_formatted": "4.2M",
-    "weekly": 1073709,
+    "weekly": 1073839,
     "weekly_formatted": "1.1M"
   },
   "stackoverflow": {
